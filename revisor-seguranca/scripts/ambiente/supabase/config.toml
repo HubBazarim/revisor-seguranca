@@ -1,0 +1,57 @@
+project_id = "revisor-seguranca"
+
+[api]
+enabled = true
+port = 56321
+schemas = ["public"]
+extra_search_path = ["public"]
+max_rows = 1000
+
+[db]
+port = 56322
+shadow_port = 56320
+major_version = 17
+
+[db.migrations]
+enabled = false
+
+[db.seed]
+enabled = false
+
+[realtime]
+enabled = false
+
+[studio]
+enabled = false
+
+[local_smtp]
+enabled = false
+
+[storage]
+enabled = false
+
+[edge_runtime]
+enabled = false
+
+[analytics]
+enabled = false
+
+[auth]
+enabled = true
+site_url = "http://127.0.0.1:56400"
+additional_redirect_urls = []
+jwt_expiry = 3600
+enable_signup = true
+minimum_password_length = 8
+
+[auth.rate_limit]
+sign_in_sign_ups = 100000
+
+# Autenticador (TOTP) ligado, como nos projetos Supabase publicados.
+[auth.mfa.totp]
+enroll_enabled = true
+verify_enabled = true
+
+[auth.email]
+enable_signup = true
+enable_confirmations = false
