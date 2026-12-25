@@ -1,0 +1,3 @@
+# Sempre LF: os scripts rodam dentro de contêineres Linux.
+* text=auto eol=lf
+*.html text eol=lf
